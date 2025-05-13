@@ -1,4 +1,3 @@
-# Permissions
 These are the permissions you can grant players and what they all do:
 
 ## Default Permissions
