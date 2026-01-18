@@ -10,7 +10,7 @@ These are all available to players by default.<br/>
 |              `tempfly.pay` |      `/tf pay [player]`       | Allows players to pay other players with their fly time[<sup>1</sup>](#footnote1). |
 |             `tempfly.shop` |          `/tf shop`           | Opens the TempFly shop GUI. (if enabled)                                           |
 |             `tempfly.help` |          `/tf help`           | Displays the TempFly Help menu.                                                    |
-| `tempfly.time.display.self |    `/tf display [on|off]`     | Toggles the ActionBar fly timer.                                                   |
+| `tempfly.time.display.self |    `/tf display [on/off]`     | Toggles the ActionBar fly timer.                                                   |
 
 ## Extras
 These you can grant to your players for extra perks.
@@ -53,7 +53,7 @@ These permissions you can grant your staff to help manage flight.
 |                              `tempfly.admin` |                                 | Grants access to Admin Help Menu, Reload, Bypass, and Infinite Flight. |
 |                                  `tempfly.*` |                                 | Grants all Tempfly permissions. Default: OP                       |
 |                     `tempfly.time.display.*` |                                 | Grants ability to toggle own and other player's flight timers. Default: OP |
-|                 `tempfly.time.display.other` | `/tf display [on|off] [player]` | Toggles the ActionBar flight timer of another player. Default: OP |
+|                 `tempfly.time.display.other` | `/tf display [on/off] [player]` | Toggles the ActionBar flight timer of another player. Default: OP |
 
 
 ## Footnotes
